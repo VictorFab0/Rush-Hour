@@ -55,6 +55,7 @@ while not gagne:
     for i in range(nombre_cases):
         if not voiture.avancer(directions_possibles[direction], plateau):
             print("Pas possible : collision ou bord du plateau")
+            nb_mouvement += 1
             break
             
     if not voiture.avancer(directions_possibles[direction], plateau):
