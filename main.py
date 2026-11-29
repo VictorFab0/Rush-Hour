@@ -60,9 +60,6 @@ while not gagne:
             break
         nb_mouvement += 1
             
-            
-
-
     if voiture_rouge.coordonnees_y == 4:
         gagne = True
 
