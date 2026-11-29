@@ -3,12 +3,14 @@ from Niveaux import niveau1
 from Niveaux import niveau2
 from Niveaux import niveau3
 
+nb_mouvement = 0
+
 DIRECTIONS = {
     "H": {"gauche": -1, "droite": 1},
     "V": {"haut": -1, "bas": 1},
 }
 
-NIVEAUX = {"1": creer_voitures, "2": creer_voitures2,"3": creer_voitures3}
+NIVEAUX = {"1": niveau1, "2": niveau2,"3": niveau3}
 
 niveau = ""
 while niveau not in NIVEAUX:
@@ -55,12 +57,11 @@ while not gagne:
     for i in range(nombre_cases):
         if not voiture.avancer(directions_possibles[direction], plateau):
             print("Pas possible : collision ou bord du plateau")
-            nb_mouvement += 1
             break
+        nb_mouvement += 1
             
-    if not voiture.avancer(directions_possibles[direction], plateau):
-        print("Pas possible : collision ou bord du plateau")
-        continue
+            
+
 
     if voiture_rouge.coordonnees_y == 4:
         gagne = True
