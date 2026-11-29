@@ -1,5 +1,6 @@
 Prompts demandés : 
   - Comment fonctionne la fonction input() en python ? Comment la mettre en place ? 
+
   - Place les autres voitures avec le code ci-joint :  
     plateau = Plateau()
     voiture_rouge = Voiture("rouge", 2, "H", 2, 0)
@@ -16,4 +17,6 @@ Prompts demandés :
     
     plateau.grille[2][0] = "R"
     plateau.grille[2][1] = "R"
+
+- En t'inspirant de la documentation de la bibliothèque colorama en python, donne moi des instructions simples pour colorer mes voitures
      
