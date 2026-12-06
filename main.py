@@ -55,7 +55,7 @@ while not gagne:
     nombre_cases = int(input("De combien de cases voulez vous déplacer la voiture ?"))
 
    if not voiture.avancer(directions_possibles[direction] * nombre_cases, plateau):
-    print("Pas possible : collision ou bord du plateau")
+        print("Pas possible : collision ou bord du plateau")
             
     if voiture_rouge.coordonnees_y == 4:
         gagne = True
